@@ -411,8 +411,11 @@ console.log(typeof discount);//string
 
 let cartTotal = (proPrice * ProQuantity) - discount;
 console.log(`Total Cart value is: ${cartTotal} and its datatype is ${typeof cartTotal}`);// here automatic coersion processed as number type.
+//Total Cart value is: 1498 and its datatype is number
+
 
 console.log("*******************************");
+
 
 /* 
 Assignment 1: 

@@ -52,3 +52,27 @@ console.log(x, y); //3,7
 console.log(10 > 5 && 20 < 30); //true
 
 console.log(null || undefined || "Playwright"); //Playwright
+
+let marks=new Array(5);
+console.log(marks);
+console.log(marks.length);
+console.log(marks[0]);
+
+let marks1=new Array(san);
+console.log(marks1);
+
+let num=[10,20,30,40,50];
+let sum=0;
+
+for (let i of num)
+{
+ sum=sum+i;
+}
+console.log(sum);
+
+let data=[1,2,3,4,5,6,7,8,9,10];
+result=0;
+if (i%2==0)
+{
+ result=     console.log(i);
+}
